@@ -15,7 +15,7 @@ Patches: crimera/piko-newx/patches-3.75.0.mpp
 Patches: MorpheApp/morphe-patches/patches-2.4.0.mpp  
 [Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.4.0)
 
-Patches: RookieEnough/De-Vanced/patches-1.6.4.mpp  
-[Changelog](https://github.com/RookieEnough/De-Vanced/releases/tag/v1.6.4)
+Patches: RookieEnough/De-Vanced/patches-1.6.6.mpp  
+[Changelog](https://github.com/RookieEnough/De-Vanced/releases/tag/v1.6.6)
 
 CLI: MorpheApp/morphe-cli/morphe-desktop-2.4.0-all.jar    
